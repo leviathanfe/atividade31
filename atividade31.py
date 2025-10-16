@@ -1,24 +1,35 @@
+
+
 # Crie um programa que permita até 3 tentativas de login.
-#  Se o usuário errar o nome ou senha três vezes, o acesso deve ser bloqueado e o programa
-#  exibirá “Usuário bloqueado por excesso de tentativas.”
+#  Se o usuário errar o nome ou senha três vezes, o acesso deve ser bloqueado e o programa exibirá
+#  “Usuário bloqueado por excesso de tentativas.”
 
-nome = input("Digite o nome: ") #o nome correto é levi
-senha = input("Digite a senha: ") #a senha correta é bonito
+senha_criada = (input("Escolha uma senha: "))
+nome_criado = (input("Escolha um nome: "))
 
-if nome == "levi" and senha == "bonito":
-    print("Login Realizado Com Sucesso!")
-if nome != "levi" or senha != "bonito":
-    print("Usuário Ou Senha incorretos, resta 2 tentativas...")
+print("Para Acessar Sua Conta, Insira O Nome E Senha Que Você Criou.")
 
-nome = input("Digite o nome: ") 
-senha = input("Digite a senha: ") 
+senha = (input("Digite sua senha: "))
+nome = (input("Digite seu nome: "))
 
-if nome != "levi" or senha != "bonito":
-    print("Usuário Ou Senha incorretos, resta 1 tentativa...")
+if senha == senha_criada and nome == nome_criado:
+    print("Login realizado com sucesso!")
+else:
+    print("Usuário ou senha incorretos, restam duas tentativas.")
+    senha = (input("Digite sua senha: "))
+    nome = (input("Digite seu nome: "))
+    
+    if senha == senha_criada and nome == nome_criado:
+        print("Login realizado com sucesso!")
 
-nome = input("Digite o nome: ") 
-senha = input("Digite a senha: ") 
+    else:
+        print("Usuário ou senha incorretos, resta uma tentativa.")
+        senha = (input("Digite sua senha: "))
+        nome = (input("Digite seu nome: "))
 
-if nome != "levi" or senha != "bonito":
-    print("Usuário Bloqueado Por Excesso De Tentativas, Tente Novamente Mais Tarde!")
+        if senha == senha_criada and nome == nome_criado:
+         print("Login realizado com sucesso!")
+
+        else:
+            print("Usuário ou senha incorretos, usuário bloqueado por excesso de tentativas.")
 
